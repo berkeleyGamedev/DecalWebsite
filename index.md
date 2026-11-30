@@ -8,16 +8,16 @@ nav_order: 0
 # Game Design and Development Decal Fall 2026
 
 {: .announcements }   
-> <h2>Week 12 (11/23)</h2>
-> <img src = "assets/announcement/feast.png" width=600>
+> <h2>Week 13 (11/30)</h2>
+> <img src = "assets/announcement/hollow-knight.gif" width=120>
 >
-> HAPPY THANKSGIVING WEEK
+> Hope you all had a fun Thanksgiving break and are ready to lock in for our last week of the DeCal! Your final submission is due **THIS THURSDAY 12/3 before class**
 >
-> ALL DECAL SESSIONS THIS WEEK ARE CANCELLED GO NOMNOM SOME FOOD :p
+> Also remember we have our final showcase on 12/5 (attendance is required for DeCal students, so do make sure to spawn at **Jacobs 310 on Saturday at 7:30pm** :p)
 >
 > |**Date**|**Due BEFORE Class**|**Assigned**|
-> | Tuesday (11/17) | None | None |
-> | Thursday (11/19) | None | Milestone 4: Final Submission, **due 12/3 before class**
+> | Tuesday (12/1) | Progress Reports | None |
+> | Thursday (12/3) | Milestone 4: Final Submission | show up to showcase on 12/5 to aurafarm next to ur project
 
 
 
