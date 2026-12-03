@@ -102,9 +102,9 @@ If you experience any bugs or typos within the project itself, please report it 
 
 [here!]: https://forms.gle/oGW8yyj6VVSsbhNE8 
 
-[Game Submission]: https://tinyurl.com/f25final
-[Reflection Spec]: https://docs.google.com/document/d/1d102Jnk2qeaObhpG9KDKCZywAtQGAzeoTs-RW67ylO4/edit?usp=sharing
-[Reflection Submission]: https://tinyurl.com/f25finalref
+[Game Submission]: https://forms.gle/v18fBPmSbguZZmw36
+[Reflection Spec]: https://docs.google.com/document/d/128hV2O9qZowG8prrwz-TGi6pNQZV1to1X16nY9nuwcA/edit?tab=t.0#heading=h.ee99oaza97np
+[Reflection Submission]: https://forms.gle/hbzqZmNsqa9kShN16
 [Trailer Guide]: https://tinyurl.com/gddTrailer
 [MVP]: https://docs.google.com/presentation/d/1YyqXXky2oNlxi8GU02GzaoJ_eIE7t1mvDoJcBMQmjFU/edit?usp=share_link
 [template]: https://docs.google.com/presentation/d/1KinR_DaVAWfIWviBe5npctMqJ4JJJlmPzSqgktCq43g/edit?usp=sharing
