@@ -8,21 +8,22 @@ nav_order: 0
 # Game Design and Development Decal Fall 2026
 
 {: .announcements }   
-> <h2>Week 13 (11/30)</h2>
-> <img src = "assets/announcement/hollow-knight.gif" width=120>
+> <img src = "assets/announcement/super-mario-dancing-with-banana-pixel-art.gif" width=120>
 >
-> Hope you all had a fun Thanksgiving break and are ready to lock in for our last week of the DeCal! Your final submission is due **THIS THURSDAY 12/3 before class**
+> ## Congratulations on completing the GDD Decal!! 🎉
 >
-> Also remember we have our final showcase on 12/5 (attendance is required for DeCal students, so do make sure to spawn at **Jacobs 310 on Saturday at 7:30pm** :p)
+> Before we part ways, a few important announcements/reminders:
 >
-> |**Date**|**Due BEFORE Class**|**Assigned**|
-> | Tuesday (12/1) | Progress Reports | None |
-> | Thursday (12/3) | Milestone 4: Final Submission | show up to showcase on 12/5 to aurafarm next to ur project
-
-
+> In case you haven't already, everyone should fill out the course reflection here: https://tinyurl.com/gddf26refspec – your feedback means a lot to us!
+> 
+> And once again, **facilitator apps are open!!** If you are interested in teaching the next generation of students for 2 units, please fill out the following form **by Sunday 11:59!** https://docs.google.com/forms/d/e/1FAIpQLScKii3Y64qIq0iGrWMi2BSF66BcimX9uKxetolw5nDB9GajOA/viewform?usp=dialog 
+> 
+> Ask a lead facilitator about the position if you have any questions!
+> That's all for now! See you all around~
+>
 
 | -------- |
-| Jump to Week: [0](#week-0), [1](#week-1), [2](#week-2), [3](#week-3), [4](#week-4), [5](#week-5), [6](#week-6), [7](#week-7), [8](#week-8), [9](#week-9), [10](#week-10), [11](#week-11)|
+| Jump to Week: [0](#week-0), [1](#week-1), [2](#week-2), [3](#week-3), [4](#week-4), [5](#week-5), [6](#week-6), [7](#week-7), [8](#week-8), [9](#week-9), [10](#week-10), [11](#week-11), [12](#week-12), [13](#week-13),[14](#week-14)|
 
 <!-- , [1](#week-1), [2](#week-2), [3](#week-3), [4](#week-4), [5](#week-5), [6](#week-6), [7](#week-7), [8](#week-8), [9](#week-9), [10](#week-10), [11](#week-11), [12](#week-12), [13](#week-13),[14](#week-14) -->
 
