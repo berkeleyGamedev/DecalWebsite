@@ -16,7 +16,9 @@ nav_order: 0
 >
 > In case you haven't already, everyone should fill out the course reflection here: https://tinyurl.com/gddf26refspec – your feedback means a lot to us!
 > 
-> And once again, **facilitator apps are open!!** If you are interested in teaching the next generation of students for 2 units, please fill out the following form **by Sunday 11:59!** https://docs.google.com/forms/d/e/1FAIpQLScKii3Y64qIq0iGrWMi2BSF66BcimX9uKxetolw5nDB9GajOA/viewform?usp=dialog 
+> And once again, **facilitator apps are open!!** If you are interested in teaching the next generation of students for 2 units, please fill out the following form **by Sunday 12/6 @ 11:59 PM!** 
+>
+>[https://forms.gle/ZGdvhswUMmYbd36y6](https://forms.gle/ZGdvhswUMmYbd36y6)
 > 
 > Ask a lead facilitator about the position if you have any questions!
 > That's all for now! See you all around~
